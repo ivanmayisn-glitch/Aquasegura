@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inspeccion</title>
+    <link rel="stylesheet" href="estilos/styles.css">
+    <link rel="icon" type="image/jpeg" href="recursos/semaforo.jpg">
+    <!-- Vinculacion de los estilos globales -->
+</head>
+<body>
+   <header>
+        <button id="regresarindex">Inicio</button>
+        <div class="marca-header">
+            <img src="recursos/semaforo.jpg" alt="Semáforo AquaSegura" class="logo-encabezado">
+            <h1>Inspeccion y semaforo de riesgo</h1>
+        </div>
+        <p>Indica que recipiente estas inspeccionando y marca las acciones de prevención que has realizado en tu depósito de agua para evaluar su nivel de seguridad.</p>
+    </header>
+
+        <main>
+            <div id="tipo_recipiente">
+                <label for="nombre">¿Qué recipiente estás inspeccionando?</label>
+                <input type="text" id="nombre" placeholder="Ej. Tinaco, tambo 200L">
+            </div>
+
+            <div id="revision">
+                <h3>Lista de verificación</h3>
+
+                <label class="item-check" for="tarea1">
+                    <input type="checkbox" id="tarea1" class="tareacheck">
+                    <span>El recipiente fue lavado y cepillado recientemente (menos de una semana)</span>
+                </label>
+
+                <label class="item-check" for="tarea2">
+                    <input type="checkbox" id="tarea2" class="tareacheck">
+                    <span>El recipiente cuenta con una tapa en buen estado y cierre hermético <strong>(Obligatorio)</strong></span>
+                </label>
+
+                <label class="item-check" for="tarea3">
+                    <input type="checkbox" id="tarea3" class="tareacheck">
+                    <span>Se aplicó la dosis correcta de cloro calculada</span>
+                </label>
+
+                <label class="item-check" for="tarea4">
+                    <input type="checkbox" id="tarea4" class="tareacheck">
+                    <span>Se eliminaron criaderos o cacharros con agua alrededor</span>
+                </label>
+            </div>
+            
+            <div id="bloque_progreso">
+                <div class="progreso-encabezado">
+                    <label for="barraprogreso">Progreso de protección:</label>
+                    <span id="porcentaje_progreso">0%</span>
+                </div>
+                <progress id="barraprogreso" value="0" max="100"></progress>
+            </div>
+
+           <div id="resultado_semaforo">
+                <!-- dibujo del semaforo -->
+                <div class="caja-semaforo">
+                    <span id="luz-roja" class="luz luz-roja"></span>
+                    <span id="luz-amarilla" class="luz luz-amarilla"></span>
+                    <span id="luz-verde" class="luz luz-verde"></span>
+                </div>
+
+                <!-- texto del resultado -->
+                <div class="info-riesgo">
+                    <h2>Nivel de riesgo</h2>
+                    <p id="resultadosemaforo">Esperando evaluación...</p>
+                </div>
+            </div>
+
+            <button id="guardar">Guardar revisión</button>
+        </main>
+   
+    <script src="scripts/botones.js"></script>
+    <script src="scripts/semaforo.js"></script>
+    <script src="scripts/guardar.js"></script>
+</body>
+</html>

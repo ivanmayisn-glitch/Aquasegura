@@ -1,0 +1,533 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F4F8FB;
+    color: #0F2942;
+    font-family: "Segoe UI", Roboto, Poppins, sans-serif;
+}
+
+/* encabezado */
+
+header {
+    background-color: #FFFFFF;
+    padding: 20px 25px 20px 110px;
+    border-bottom: 1px solid #DDDDDD;
+    box-shadow: 0 2px 5px #CCCCCC;
+}
+
+header h1 {
+    color: #0F2942;
+}
+
+header p {
+    color: #42576A;
+}
+
+/* boton de regreso */
+
+#regresarindex {
+    background-color: #0F2942;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+#regresarindex:hover {
+    background-color: #0E7490;
+}
+
+/* el contenedor principal */
+
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px #CCCCCC;
+}
+
+/* los botones generales */
+
+button {
+    background-color: #0F2942;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0E7490;
+}
+
+/* boton de la portada */
+
+nav#opciones {
+    width: 90%;
+    max-width: 850px;
+    margin: 25px auto;
+    display: flex;
+    gap: 20px;
+}
+
+nav#opciones button {
+    flex: 1;
+    padding: 25px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+nav#opciones button:hover {
+    background-color: #0E7490;
+}
+
+/* calculadora */
+
+#opcionesaelegir {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+}
+
+#entradalitros {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+}
+
+#calcular {
+    width: 100%;
+    background-color: #0E7490;
+    padding: 15px;
+}
+
+#resultado {
+    background-color: #EAF6F8;
+    border-left: 5px solid #0E7490;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+/* el historial */
+
+#contenedor_historial > div {
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-left: 5px solid #0E7490;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+#borrar {
+    width: 100%;
+    background-color: #B4232F;
+}
+
+#borrar:hover {
+    background-color: #8F1721;
+}
+
+/* diseño para celulares */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    main {
+        width: 85%;
+        padding: 15px;
+    }
+
+    nav#opciones {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    nav#opciones button {
+        width: 100%;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+    #regresarindex {
+        width: auto;
+    }
+
+    #opcionesaelegir,
+    #entradalitros {
+        width: 100%;
+    }
+
+}
+
+/* PARTE DEL SEMAFORO Y CHECKLIST */
+
+#tipo_recipiente {
+    margin-bottom: 20px;
+}
+
+#tipo_recipiente label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* cuadro para escribir el nombre del recipiente */
+
+#nombre {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* lista de casillas en vertical */
+
+#revision {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+#revision h3 {
+    margin: 0 0 5px 0;
+    color: #0F2942;
+}
+
+/* cada cuadrito o tarjeta de las opciones */
+
+.item-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 15px;
+    background-color: #F8FAFC;
+    border: 1px solid #DCE6EE;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.item-check:hover {
+    background-color: #EAF6F8;
+    border-color: #0E7490;
+}
+
+.item-check input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    accent-color: #0E7490;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* barra de progreso */
+
+#barraprogreso {
+    width: 100%;
+    height: 14px;
+    border: none;
+    border-radius: 8px;
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: #DCE6EE;
+    overflow: hidden;
+}
+
+#barraprogreso::-webkit-progress-bar {
+    background-color: #DCE6EE;
+    border-radius: 8px;
+}
+
+#barraprogreso::-webkit-progress-value {
+    background-color: #0E7490;
+    border-radius: 8px;
+}
+
+#barraprogreso::-moz-progress-bar {
+    background-color: #0E7490;
+    border-radius: 8px;
+}
+
+/* boton de guardar */
+
+#guardar {
+    width: 100%;
+    background-color: #0E7490;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+#guardar:hover {
+    background-color: #0F2942;
+}
+
+/* CONTENEDOR DEL SEMAFORO Y EL TEXTO */
+
+#resultado_semaforo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #F8FAFC;
+    border: 1px solid #DCE6EE;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* caja oscura del semaforo */
+
+.caja-semaforo {
+    background-color: #1E293B;
+    padding: 12px 14px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* circulos de las luces apagadas */
+
+.luz {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #334155;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* colores cuando se enciende cada luz */
+
+.luz-roja.activa {
+    background-color: #EF4444;
+    box-shadow: 0 0 14px #EF4444;
+}
+
+.luz-amarilla.activa {
+    background-color: #F59E0B;
+    box-shadow: 0 0 14px #F59E0B;
+}
+
+.luz-verde.activa {
+    background-color: #22C55E;
+    box-shadow: 0 0 14px #22C55E;
+}
+
+/* cuadro de texto a la derecha del semaforo */
+
+.info-riesgo {
+    flex: 1;
+}
+
+.info-riesgo h2 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+#resultadosemaforo {
+    margin: 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    background-color: #E2E8F0;
+    color: #334155;
+    font-weight: 500;
+}
+
+/* colores del cuadro de texto segun el riesgo */
+
+#resultadosemaforo.alerta-roja {
+    background-color: #FEE2E2;
+    border-left: 5px solid #DC2626;
+    color: #991B1B;
+}
+
+#resultadosemaforo.alerta-amarilla {
+    background-color: #FEF3C7;
+    border-left: 5px solid #D97706;
+    color: #92400E;
+}
+
+#resultadosemaforo.alerta-verde {
+    background-color: #DCFCE7;
+    border-left: 5px solid #16A34A;
+    color: #166534;
+}
+
+/* ajuste del semaforo en celulares */
+
+@media (max-width: 600px) {
+    #resultado_semaforo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .caja-semaforo {
+        flex-direction: row;
+    }
+}
+
+
+/* logotipos del encabezado */
+
+header {
+    padding-left: 25px;
+}
+
+.marca-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo-principal {
+    height: 85px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo-encabezado {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .logo-principal {
+        height: 68px;
+    }
+
+    .logo-encabezado {
+        width: 46px;
+        height: 46px;
+    }
+}
+
+/* iconos dentro de los botones de inicio */
+
+nav#opciones button {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.icono-boton {
+    width: 28px;
+    height: 28px;
+    stroke: #FFFFFF;
+}
+
+/* seccion informativa sobre el dengue */
+
+#guia_prevencion {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto 40px auto;
+}
+
+#guia_prevencion h2 {
+    color: #0F2942;
+    margin-bottom: 16px;
+    font-size: 21px;
+}
+
+.grid-prevencion {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.tarjeta-info {
+    display: flex;
+    align-items: center; /* centra el icono verticalmente en medio de la tarjeta */
+    gap: 14px;
+    background-color: #FFFFFF;
+    border: 1px solid #DCE6EE;
+    border-top: 5px solid #0E7490;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.ilustracion-tarjeta {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.texto-tarjeta h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: #0F2942;
+}
+
+.texto-tarjeta p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #42576A;
+}
+
+/* tarjeta roja de sintomas de alerta */
+
+.tarjeta-alerta {
+    background-color: #FEF2F2;
+    border-color: #FECACA;
+    border-top: none;
+    border-left: 5px solid #DC2626;
+}
+
+.tarjeta-alerta h3 {
+    color: #991B1B;
+}
+
+.tarjeta-alerta ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #7F1D1D;
+}
+
+.tarjeta-alerta li {
+    margin-bottom: 5px;
+}
+
+/* ajuste de las tarjetas en celulares */
+
+@media (max-width: 750px) {
+    .grid-prevencion {
+        grid-template-columns: 1fr;
+    }
+}

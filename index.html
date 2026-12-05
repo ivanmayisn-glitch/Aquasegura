@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aquasegura</title>
+    <link rel="stylesheet" href="estilos/styles.css">
+    <link rel="icon" type="image/jpeg" href="recursos/principal.jpg">
+    <!-- Vinculacion de los estilos globales -->
+</head>
+<body>
+    <header id="encabezado">
+        <div class="marca-header">
+            <img src="recursos/principal.jpg" alt="Logo AquaSegura" class="logo-principal">
+        </div>
+    </header>
+    <main id="objetivo">
+        <h2>¿Que es Aquasegura?</h2>
+
+    <p>Su objetivo principal es prevenir la reproducción del mosquito transmisor del dengue y orientar
+        sobre la cantidad exacta de cloro que se debe usar para desinfectar el agua.
+    </p>
+    <p>Para lograrlo, la plataforma incluye un dosificador para saber cuánto cloro agregar
+        según los litros almacenados, un checklist de revisión con semáforo  de riesgo integrado para evaluar al instante el estado del recipiente 
+        (como la tapa y su limpieza), y un historial de revisiones.
+    </p>
+    </main>
+    
+    <!-- tus 3 botones en su mismo orden original, solo con su icono -->
+    <nav id="opciones">
+        <button id="btncalculadora">
+            <svg class="icono-boton" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4.5l5 5"/>
+                <path d="M18 2l4 4-3.5 3.5-4-4L18 2z"/>
+                <path d="M14.5 9.5L6 18l-2 4 4-2 8.5-8.5"/>
+                <circle cx="5" cy="19" r="1.5"/>
+            </svg>
+            ¿Cuanto cloro usar?
+        </button>
+
+        <button id="btnchecklist">
+            <svg class="icono-boton" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="3" rx="1"/>
+                <path d="M6 7v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7"/>
+            </svg>
+            Revision del recipiente
+        </button>
+
+        <button id="btnhistorial">
+            <svg class="icono-boton" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                <path d="M3 3v5h5"/>
+                <path d="M12 7v5l4 2"/>
+            </svg>
+            Historial de Revisiones
+        </button>
+    </nav>
+
+    <!-- informacion sobre el dengue debajo de los botones (opcion 2) -->
+    <section id="guia_prevencion">
+        <h2>Guía Rápida de Prevención y Salud</h2>
+
+        <div class="grid-prevencion">
+            <!-- tarjeta 1: mosquito -->
+            <article class="tarjeta-info">
+                <svg class="ilustracion-tarjeta" viewBox="0 0 64 64" fill="none">
+                    <!-- agua -->
+                    <rect x="8" y="44" width="48" height="12" rx="4" fill="#BAE6FD"/>
+                    <path d="M12 48c4-2 8 2 12 0s8 2 12 0 8 2 12 0" stroke="#0284C7" stroke-width="2" stroke-linecap="round"/>
+                    <!-- mosquito -->
+                    <ellipse cx="32" cy="28" rx="9" ry="4" fill="#1E293B"/>
+                    <circle cx="21" cy="27" r="3.5" fill="#1E293B"/>
+                    <path d="M18 28l-8 4" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+                    <ellipse cx="34" cy="20" rx="8" ry="3.5" transform="rotate(-25 34 20)" fill="#94A3B8" fill-opacity="0.7" stroke="#475569" stroke-width="1.5"/>
+                    <path d="M27 31l-5 11M32 32l-1 11M37 31l6 11" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <div class="texto-tarjeta">
+                    <h3>¿Cómo se reproduce el mosquito?</h3>
+                    <p>El mosquito <em>Aedes aegypti</em> deposita sus huevos en las paredes de recipientes con agua limpia y estancada dentro del hogar. Sus huevos resisten secos durante meses hasta volver a tocar agua.</p>
+                </div>
+            </article>
+
+            <!-- tarjeta 2: tambo y gota -->
+            <article class="tarjeta-info">
+                <svg class="ilustracion-tarjeta" viewBox="0 0 64 64" fill="none">
+                    <!-- tambo/tinaco -->
+                    <rect x="14" y="16" width="28" height="36" rx="4" fill="#E0F2FE" stroke="#0F2942" stroke-width="2.5"/>
+                    <path d="M14 34h28v14a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V34z" fill="#06B6D4"/>
+                    <!-- tapa -->
+                    <rect x="11" y="12" width="34" height="5" rx="2.5" fill="#0E7490" stroke="#0F2942" stroke-width="2"/>
+                    <rect x="23" y="8" width="10" height="4" rx="1.5" fill="#0F2942"/>
+                    <!-- gota -->
+                    <path d="M48 34s7 8 7 12.5a7 7 0 1 1-14 0C41 42 48 34 48 34z" fill="#38BDF8" stroke="#0F2942" stroke-width="2"/>
+                </svg>
+                <div class="texto-tarjeta">
+                    <h3>¿Por qué clorar y tapar el agua?</h3>
+                    <p>La dosis exacta de cloro desinfecta el agua almacenada, pero con el calor se evapora rápido. Mantener el depósito con tapa hermética impide que el cloro se pierda y evita que el mosquito entre.</p>
+                </div>
+            </article>
+
+            <!-- tarjeta 3: botiquin y alerta -->
+            <article class="tarjeta-info tarjeta-alerta">
+                <svg class="ilustracion-tarjeta" viewBox="0 0 64 64" fill="none">
+                    <!-- botiquin -->
+                    <rect x="10" y="20" width="36" height="28" rx="4" fill="#FFFFFF" stroke="#991B1B" stroke-width="2.5"/>
+                    <path d="M22 20v-4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4" stroke="#991B1B" stroke-width="2.5"/>
+                    <path d="M28 28v12M22 34h12" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+                    <!-- triangulo de alerta -->
+                    <path d="M46 34l10 18H36l10-18z" fill="#FCA5A5" stroke="#991B1B" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M46 41v4" stroke="#991B1B" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="46" cy="48.5" r="1.2" fill="#991B1B"/>
+                </svg>
+                <div class="texto-tarjeta">
+                    <h3>Síntomas de alerta y qué NO hacer</h3>
+                    <ul>
+                        <li>Fiebre alta, dolor de cabeza y detrás de los ojos.</li>
+                        <li><strong>¡NO automedicarse!</strong> Evita aspirina o ibuprofeno.</li>
+                        <li>Acude de inmediato a tu centro de salud.</li>
+                    </ul>
+                </div>
+            </article>
+        </div>
+    </section>
+    <script src="scripts/botones.js"></script>
+
+    
+</body>
+</html>
